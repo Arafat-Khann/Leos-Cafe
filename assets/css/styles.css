@@ -1,0 +1,513 @@
+:root {
+  --primary: #f2e40b;
+  --secondary: #3a3a3a;
+  --accent: #1f1f1f;
+  --text-light: #f7f7f7;
+  --text-muted: #d6d6d6;
+  --card-glass: rgba(255, 255, 255, 0.08);
+  --card-border: rgba(255, 255, 255, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 80% 0%, #545454 0%, var(--secondary) 35%, #2f2f2f 100%);
+  color: var(--text-light);
+  font-family: "Manrope", sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.section-padding {
+  padding: 4.5rem 0;
+}
+
+.site-header {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.site-header.scrolled {
+  background: rgba(31, 31, 31, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.navbar-brand {
+  font-family: "Bangers", "Luckiest Guy", cursive;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  color: var(--primary);
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: #fff56f;
+}
+
+.nav-link {
+  color: #fff;
+  font-weight: 700;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--primary);
+}
+
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.cart-btn {
+  background: var(--primary);
+  color: #111;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.cart-btn:hover {
+  background: #fff56f;
+}
+
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: url("https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=80")
+    center/cover no-repeat fixed;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.35));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 7rem;
+  animation: fadeUp 0.8s ease-out both;
+}
+
+.hero-chip {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.9rem;
+  background: rgba(242, 228, 11, 0.2);
+  border: 1px solid rgba(242, 228, 11, 0.5);
+  border-radius: 999px;
+  color: #fff9a4;
+  font-weight: 700;
+}
+
+.hero-section h1 {
+  max-width: 760px;
+  margin-bottom: 1rem;
+  color: #fff;
+  font-family: "Bangers", "Luckiest Guy", cursive;
+  font-size: clamp(2.5rem, 7vw, 5.1rem);
+  line-height: 1;
+  letter-spacing: 1.5px;
+}
+
+.hero-section p {
+  max-width: 580px;
+  font-size: clamp(1rem, 2.4vw, 1.25rem);
+  color: var(--text-muted);
+}
+
+.hero-cta-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #111;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 0.75rem 1.4rem;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: #fff56f;
+  border-color: #fff56f;
+  color: #111;
+}
+
+.hero-btn {
+  box-shadow: 0 12px 35px rgba(242, 228, 11, 0.3);
+}
+
+.section-head h2 {
+  font-family: "Bangers", "Luckiest Guy", cursive;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.section-head p {
+  color: #e0e0e0;
+}
+
+.section-accent {
+  background: linear-gradient(180deg, rgba(31, 31, 31, 0.45), rgba(31, 31, 31, 0.75));
+}
+
+.menu-section-block {
+  padding: 1.1rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.menu-section-title {
+  font-family: "Bangers", "Luckiest Guy", cursive;
+  letter-spacing: 0.8px;
+  font-size: 2rem;
+}
+
+.toggle-menu-section {
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.toggle-menu-section:hover,
+.toggle-menu-section:focus {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #111;
+}
+
+.size-picker-modal {
+  background: #1f1f1f;
+  color: #fff;
+  border: 1px solid rgba(242, 228, 11, 0.3);
+  border-radius: 1.1rem;
+}
+
+.size-picker-modal .modal-title {
+  font-family: "Bangers", "Luckiest Guy", cursive;
+  font-size: 1.75rem;
+  letter-spacing: 0.8px;
+  color: var(--primary);
+}
+
+.size-picker-modal .btn-close-white {
+  filter: invert(1);
+}
+
+.size-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  gap: 1rem;
+}
+
+.size-option:last-child {
+  border-bottom: 0;
+}
+
+.size-option-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.size-option-name {
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.size-option-price {
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.glass-card,
+.menu-card,
+.best-seller-card,
+.review-card,
+.contact-card,
+.order-summary {
+  background: var(--card-glass);
+  border: 1px solid var(--card-border);
+  border-radius: 1.1rem;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.glass-card,
+.review-card,
+.contact-card,
+.order-summary {
+  padding: 1.25rem;
+}
+
+.glass-card h3,
+.review-card h3,
+.contact-card h2,
+.order-summary h2,
+.offcanvas h2,
+.checkout-form-wrap h1 {
+  font-family: "Bangers", "Luckiest Guy", cursive;
+  letter-spacing: 0.7px;
+}
+
+.menu-card,
+.best-seller-card {
+  height: 100%;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover,
+.best-seller-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.35);
+}
+
+.menu-card img,
+.best-seller-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.best-seller-card img {
+  height: 250px;
+}
+
+.menu-card-body,
+.best-seller-body {
+  padding: 1rem;
+}
+
+.menu-title,
+.best-title {
+  margin: 0;
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.menu-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.7rem;
+}
+
+.menu-price,
+.best-price {
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.best-badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: var(--primary);
+  color: #101010;
+  font-weight: 800;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+}
+
+.best-seller-card {
+  position: relative;
+  animation: fadeUp 0.65s ease both;
+}
+
+.stars {
+  color: var(--primary);
+  letter-spacing: 2px;
+  margin-bottom: 0.55rem;
+}
+
+.contact-card p {
+  color: #ededed;
+}
+
+.map-wrap {
+  overflow: hidden;
+  border-radius: 1.1rem;
+  border: 1px solid var(--card-border);
+}
+
+.map-wrap iframe {
+  width: 100%;
+  min-height: 320px;
+  border: 0;
+}
+
+.sticky-order-btn {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1045;
+  background: var(--primary);
+  color: #151515;
+  text-decoration: none;
+  font-weight: 800;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+}
+
+.sticky-order-btn:hover {
+  background: #fff56f;
+  color: #111;
+}
+
+.offcanvas {
+  background: #f5f5f5;
+  color: #111;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  border-bottom: 1px solid #d4d4d4;
+  padding: 0.65rem 0;
+}
+
+.cart-item-name {
+  font-weight: 800;
+}
+
+.qty-actions {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.qty-btn {
+  border: 1px solid #222;
+  background: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.remove-item {
+  border: 0;
+  background: transparent;
+  color: #a12222;
+  font-size: 0.86rem;
+  padding: 0;
+}
+
+.checkout-body {
+  min-height: 100vh;
+}
+
+.checkout-header {
+  background: rgba(242, 228, 11, 0.95);
+}
+
+.checkout-header .navbar-brand {
+  color: #111;
+}
+
+.checkout-form-wrap .form-control {
+  border-radius: 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.checkout-form-wrap .form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(242, 228, 11, 0.25);
+  border-color: rgba(242, 228, 11, 0.8);
+}
+
+.checkout-error {
+  min-height: 1.5rem;
+  color: #ff8b8b;
+  font-weight: 700;
+}
+
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.empty-state {
+  padding: 1rem;
+  text-align: center;
+  color: #b0b0b0;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    margin-top: 0.6rem;
+    background: rgba(0, 0, 0, 0.78);
+    border-radius: 0.9rem;
+    padding: 0.75rem;
+  }
+
+  .hero-section {
+    background-attachment: scroll;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section-padding {
+    padding: 3.3rem 0;
+  }
+
+  .hero-content {
+    padding-top: 6rem;
+  }
+
+  .menu-card img,
+  .best-seller-card img {
+    height: 190px;
+  }
+
+  .sticky-order-btn {
+    right: 0.75rem;
+    bottom: 0.75rem;
+  }
+}

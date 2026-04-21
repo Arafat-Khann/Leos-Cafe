@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Leo's Cafe in Chak Shahzad, Islamabad. Order fresh pizza, zingers, shawarmas, and more."
+    />
+    <title>Leo's Cafe | Chak Shahzad Islamabad</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=Luckiest+Guy&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="sticky-order-btn" href="checkout.html">Order Now</a>
+
+    <header class="site-header fixed-top">
+      <nav class="navbar navbar-expand-lg py-2">
+        <div class="container">
+          <a class="navbar-brand" href="#hero">Leo's Cafe</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+              <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+              <li class="nav-item"><a class="nav-link" href="#best-sellers">Best Sellers</a></li>
+              <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+              <li class="nav-item ms-lg-2">
+                <button class="btn cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartCanvas">
+                  Cart <span id="cartCount" class="badge text-bg-dark">0</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <span class="hero-chip">Serving Chak Shahzad Till 3 AM</span>
+          <h1>Late Night Cravings? Leo's Cafe Has You Covered.</h1>
+          <p>Fresh Pizza, Zingers, and Shawarmas Delivered in Chak Shahzad.</p>
+          <div class="hero-cta-wrap">
+            <a class="btn btn-primary hero-btn" href="#menu">Order Now</a>
+            <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartCanvas">
+              View Cart
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-padding" id="highlights">
+        <div class="container">
+          <div class="section-head text-center">
+            <h2>Why Leo's Cafe</h2>
+            <p>Built for speed, freshness, and midnight comfort food cravings.</p>
+          </div>
+          <div class="row g-4 mt-1">
+            <div class="col-md-4">
+              <article class="glass-card h-100">
+                <h3>Fast Delivery</h3>
+                <p>Hot food delivered quickly across Chak Shahzad and nearby streets.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="glass-card h-100">
+                <h3>Fresh Ingredients</h3>
+                <p>Daily prepped sauces, crisp vegetables, and premium meats.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="glass-card h-100">
+                <h3>Late Night Open</h3>
+                <p>We stay open till 3 AM, perfect for your late-night hunger.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-padding section-accent" id="menu">
+        <div class="container">
+          <div class="section-head d-flex flex-column flex-lg-row justify-content-between align-items-lg-center">
+            <div>
+              <h2>Menu</h2>
+              <p>Pizza, Burgers, and Deals update automatically from your verified menu data.</p>
+            </div>
+            <a class="btn btn-primary mt-3 mt-lg-0" href="checkout.html">Proceed to Checkout</a>
+          </div>
+
+          <div class="menu-section-block mt-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h3 class="menu-section-title mb-0">Regular Pizza</h3>
+              <button class="btn btn-outline-light btn-sm toggle-menu-section" type="button" data-section="regular-pizza">
+                Show More
+              </button>
+            </div>
+            <div id="menuSection-regular-pizza" class="row g-4"></div>
+          </div>
+
+          <div class="menu-section-block mt-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h3 class="menu-section-title mb-0">Premium Pizza</h3>
+              <button class="btn btn-outline-light btn-sm toggle-menu-section" type="button" data-section="premium-pizza">
+                Show More
+              </button>
+            </div>
+            <div id="menuSection-premium-pizza" class="row g-4"></div>
+          </div>
+
+          <div class="menu-section-block mt-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h3 class="menu-section-title mb-0">Burgers</h3>
+              <button class="btn btn-outline-light btn-sm toggle-menu-section" type="button" data-section="burgers">
+                Show More
+              </button>
+            </div>
+            <div id="menuSection-burgers" class="row g-4"></div>
+          </div>
+
+          <div class="menu-section-block mt-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h3 class="menu-section-title mb-0">Deals</h3>
+              <button class="btn btn-outline-light btn-sm toggle-menu-section" type="button" data-section="deals">
+                Show More
+              </button>
+            </div>
+            <div id="menuSection-deals" class="row g-4"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-padding" id="best-sellers">
+        <div class="container">
+          <div class="section-head text-center">
+            <h2>Best Sellers</h2>
+            <p>Most ordered dishes this week.</p>
+          </div>
+          <div id="bestSellerGrid" class="row g-4 mt-1"></div>
+        </div>
+      </section>
+
+      <section class="section-padding section-accent" id="reviews">
+        <div class="container">
+          <div class="section-head text-center">
+            <h2>Customer Reviews</h2>
+            <p>What regulars in Chak Shahzad say about Leo's Cafe.</p>
+          </div>
+          <div class="row g-4 mt-1">
+            <div class="col-md-4">
+              <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The zinger and fries combo arrives hot every time. Perfect midnight meal."</p>
+                <h3>Hassan R.</h3>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Best shawarma in the area. Fast delivery and very generous portions."</p>
+                <h3>Ayesha M.</h3>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Pizza crust is crispy, toppings are fresh, and service is always friendly."</p>
+                <h3>Usman K.</h3>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-padding" id="contact">
+        <div class="container">
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-5">
+              <article class="contact-card h-100">
+                <h2>Contact & Location</h2>
+                <p><strong>Address:</strong> Chak Shahzad, Islamabad</p>
+                <p><strong>Phone:</strong> +92 300 0000000</p>
+                <p><strong>Opening Hours:</strong> 4 PM - 3 AM (Daily)</p>
+                <a class="btn btn-primary mt-2" href="checkout.html">Order for Delivery</a>
+              </article>
+            </div>
+            <div class="col-lg-7">
+              <div class="map-wrap h-100">
+                <iframe
+                  title="Leo's Cafe Location"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=Chak+Shahzad+Islamabad&output=embed"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal fade" id="sizePicker" tabindex="-1" aria-labelledby="sizePickerLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content size-picker-modal">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" id="sizePickerLabel">Choose Size</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body" id="sizePickerOptions"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartCanvas" aria-labelledby="cartCanvasLabel">
+      <div class="offcanvas-header">
+        <h2 id="cartCanvasLabel">Your Cart</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer mt-auto pt-3">
+          <div class="d-flex justify-content-between fw-bold mb-3">
+            <span>Total:</span>
+            <span id="cartTotal">PKR 0</span>
+          </div>
+          <a href="checkout.html" class="btn btn-primary w-100 mb-2">Checkout</a>
+          <button id="clearCart" class="btn btn-outline-dark w-100" type="button">Clear Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
