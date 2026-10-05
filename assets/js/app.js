@@ -657,7 +657,7 @@ const menuItems = [
   },
 ];
 
-const WHATSAPP_NUMBER = "92XXXXXXXXXX";
+const WHATSAPP_NUMBER = "923470390716";
 
 const regularPizzaOrder = [
   "pizza-fajita",
